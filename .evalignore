@@ -1,0 +1,4 @@
+*.pdf
+/chroma_tutoring_db
+.env
+requirements.txt
